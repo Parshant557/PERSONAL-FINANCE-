@@ -1,0 +1,47 @@
+/* Background */
+.stApp {
+    background-color: #f5f7fa;
+}
+
+/* Title */
+h1 {
+    color: #1565C0;
+    text-align: center;
+}
+
+/* Buttons */
+.stButton > button {
+    width: 100%;
+    background-color: #1565C0;
+    color: white;
+    border-radius: 8px;
+    height: 45px;
+    border: none;
+    font-size: 16px;
+}
+
+.stButton > button:hover {
+    background-color: #0D47A1;
+}
+
+/* Metrics */
+[data-testid="stMetric"] {
+    background: white;
+    border-radius: 12px;
+    padding: 15px;
+    border: 1px solid #ddd;
+}
+
+/* Tables */
+[data-testid="stDataFrame"] {
+    border-radius: 10px;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background-color: #1565C0;
+}
+
+section[data-testid="stSidebar"] * {
+    color: white;
+}
